@@ -1,0 +1,1 @@
+Source: https://github.com/coreyhaines31/marketingskills (MIT). Copied unchanged.
